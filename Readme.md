@@ -19,7 +19,7 @@ A simple and fast web app that uses **Gemini 2.5 Flash** to extract information 
 
 1. **Clone this repo**  
    ```bash
-   git clone https://github.com/yourusername/invoice-extractor.git
+   git clone https://github.com/asifongit/MultiLanguage-Invoice-Extractor.git
    cd invoice-extractor
 2. **Install dependencies**
 
